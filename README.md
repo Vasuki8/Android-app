@@ -2,7 +2,7 @@
 
 Compare Indian mutual funds, index funds and ETFs with their index and their category, and keep track of your own portfolio.
 
-**[Download the app](https://github.com/Vasuki8/Android-app/raw/main/app-release.apk)** (APK, 56 MB) · **[Download the starter data file](https://github.com/Vasuki8/Android-app/releases/download/starter-data/full-starter.zip)** (zip, 69 MB)
+**[Download the app](https://github.com/Vasuki8/Android-app/raw/main/app-release.apk)** (APK, 56 MB) · **[Download the starter data file](https://github.com/Vasuki8/Android-app/releases/download/starter-data/full-starter.zip)** (zip, 71 MB)
 
 It needs Android 8 or later on a 64-bit phone.
 
